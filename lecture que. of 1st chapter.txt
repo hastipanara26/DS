@@ -1,0 +1,20 @@
+1) what is data structure explain with it's classification-10 marks-imp
+2) write a difference between linear and non linear data structure-5 marks(write 6 difference)
+3) what is data structure, also explain it's operation-5 marks
+4) explain abstract data type with example-5 marks-imp
+5) what is abstract data type explain with it's features-5 marks-imp
+6) what is algorithm. explain algorithm efficiency-5 marks-imp
+7) write a note on algorithm cases- 5 marks
+8) what is searching explain Characteristics of Searching-5  marks
+9) write a note on linear search with one example-5 marks
+10) write a program to implement linear search-10 marks
+12) write a note on binary search with one example -5 marks-imp
+13) write a program to implement binary search-10 marks-mimp
+
+
+note:
+in program write 4 things
+i) definition
+ii) code
+iii) explanation
+iv) output
